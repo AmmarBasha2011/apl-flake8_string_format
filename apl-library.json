@@ -1,20 +1,20 @@
 {
-  "name": "flake8_string_format",
-  "package": "flake8-string-format",
-  "version": "1.0.0",
-  "title": "مكتبة flake8_string_format — مكتبة flake8_string_format للغة APL للغة APL",
-  "description": "مكتبة flake8_string_format للغة APL. كلمات عربية للغة APL تلف حزمة flake8_string_format.",
-  "entry": "flake8_string_format_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "flake8-string-format"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "flake8_string_format"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-flake8_string_format"
+ "name": "flake8_string_format",
+ "package": "flake8-string-format",
+ "version": "1.0.0",
+ "title": "مكتبة flake8_string_format للغة APL",
+ "description": "مكتبة flake8_string_format للغة APL. كلمات عربية للغة APL تلف حزمة flake8_string_format.",
+ "entry": "flake8_string_format_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "flake8-string-format"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "flake8_string_format"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-flake8_string_format"
 }
